@@ -1,0 +1,29 @@
+{
+  "video_path": "/Users/vipingoyal/TrafficSENSE/Inputs/Divided/traffic_surveillance_video.mp4",
+  "roi_mode": "straight",
+  "parameters": {
+    "num_road_lanes": 2,
+    "target_width": 25.0,
+    "target_height": 100.0
+  },
+  "polygons": {
+    "source": [
+      [
+        384,
+        378
+      ],
+      [
+        1536,
+        378
+      ],
+      [
+        1824,
+        1026
+      ],
+      [
+        96,
+        1026
+      ]
+    ]
+  }
+}

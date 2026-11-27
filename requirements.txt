@@ -1,0 +1,10 @@
+ultralytics
+supervision
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+streamlit
+pillow
+traci

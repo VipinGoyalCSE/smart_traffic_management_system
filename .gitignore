@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+yolov8n.pt
+output.mp4
+current_frame.jpg
+live_state.json
+*.csv
+*.mp4
+*.MP4
+twin.*
+Outputs/
+Performance metrics evaluation/

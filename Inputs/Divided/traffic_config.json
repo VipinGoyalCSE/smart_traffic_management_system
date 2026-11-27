@@ -1,0 +1,48 @@
+{
+    "video_path": "/content/drive/MyDrive/Traffic_week4/traffic_surveillance_video.mp4",
+    "roi_mode": "divided",
+    "parameters": {
+        "num_lanes_left": 3,
+        "num_lanes_right": 3,
+        "median_gap": 7.0,
+        "target_height": 190.0
+    },
+    "polygons": {
+        "source_left": [
+            [
+                287,
+                509
+            ],
+            [
+                835,
+                216
+            ],
+            [
+                904,
+                215
+            ],
+            [
+                801,
+                512
+            ]
+        ],
+        "source_right": [
+            [
+                1038,
+                505
+            ],
+            [
+                948,
+                228
+            ],
+            [
+                1015,
+                220
+            ],
+            [
+                1462,
+                502
+            ]
+        ]
+    }
+}

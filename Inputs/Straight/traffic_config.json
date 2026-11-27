@@ -1,0 +1,29 @@
+{
+    "video_path": "/content/drive/MyDrive/Traffic_week4/traffic_emergency.mp4",
+    "roi_mode": "straight",
+    "parameters": {
+        "num_road_lanes": 3,
+        "target_width": 11.0,
+        "target_height": 140.0
+    },
+    "polygons": {
+        "source": [
+            [
+                765,
+                903
+            ],
+            [
+                635,
+                316
+            ],
+            [
+                718,
+                306
+            ],
+            [
+                1871,
+                774
+            ]
+        ]
+    }
+}
