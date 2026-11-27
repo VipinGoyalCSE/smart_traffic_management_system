@@ -1,3 +1,58 @@
+
+1. Windows PC par (100% Terminal se)
+Step 1: Python aur Git install karein
+Start menu se Command Prompt (cmd) ya PowerShell kholein aur ye dono commands chalayein:
+
+DOS
+winget install -e --id Python.Python.3.12 --accept-package-agreements --accept-source-agreements
+winget install -e --id Git.Git --accept-package-agreements --accept-source-agreements
+(Install hone ke baad Command Prompt ko band karke dobara kholein, taaki python aur git PATH mein load ho jayein.)
+
+Step 2: Project setup aur AI Engine chalayein (Window 1)
+
+DOS
+git clone https://github.com/VipinGoyalCSE/smart_traffic_management_system.git
+cd smart_traffic_management_system
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python run.py
+(Video path mangne par koi bhi .mp4 video drag-and-drop karke Enter dabayein, phir lanes ke liye seedha Enter dabayein.)
+
+Step 3: Live Dashboard chalayein (Window 2)
+Ek naya Command Prompt kholein aur chalayein:
+
+DOS
+cd smart_traffic_management_system
+python -m streamlit run app.py
+2. Mac par (100% Terminal se)
+Step 1: Python3 aur Git install karein
+Terminal mein chalayein aur pop-up mein Install par click karein:
+
+Bash
+xcode-select --install
+Step 2: Project setup aur AI Engine chalayein (Tab 1)
+
+Bash
+git clone https://github.com/VipinGoyalCSE/smart_traffic_management_system.git
+cd smart_traffic_management_system
+python3 -m pip install --upgrade pip
+python3 -m pip install -r requirements.txt
+python3 run.py
+(Video path mangne par Finder se koi bhi .mp4 video drag-and-drop karke Enter dabayein, phir lanes ke liye seedha Enter dabayein.)
+
+Step 3: Live Dashboard chalayein (Tab 2)Cmd + T dabakar naya tab kholein aur chalayein:
+
+Bash
+cd smart_traffic_management_system
+python3 -m streamlit run app.py
+
+
+
+
+
+
+
+
 # Traffic Surveillance & Cognitive Digital Twin System
 
 A real-time traffic analysis platform that uses YOLOv8 and computer vision to detect vehicles, estimate speeds, flag lane crossings, compute traffic risk scores, predict future traffic density and risk, adaptively control traffic signal timings, detect emergency vehicles via a custom-trained dual-model pipeline, and mirror the live scene into a **SUMO-powered digital twin** rendered in an interactive web dashboard — all from video footage, for straight roads, divided carriageways, or full intersections.
